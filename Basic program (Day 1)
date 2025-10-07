@@ -1,0 +1,241 @@
+1.INPUT AND OUTPUT PRACTICE 
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+     Scanner o = new Scanner(System.in);
+     int a= o.nextInt();
+     float b = o.nextFloat();
+     char c = o.next().charAt(0);
+     long d = o.nextLong();
+     double e = o.nextDouble();
+     System.out.println(a);
+     System.out.println(b);
+     System.out.println(c);
+     System.out.println(d);
+     System.out.println(e);
+    
+}
+}
+
+
+
+2.Progressive Float Execution
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+     Scanner o = new Scanner(System.in);
+     float num = o.nextFloat();
+     System.out.printf("%.5f\n",num);
+     System.out.printf("%.4f\n",num);
+     System.out.printf("%.3f\n",num);
+     System.out.printf("%.2f\n",num);
+     System.out.printf("%.1f\n",num);
+     System.out.printf("%.0f\n",num);
+     
+  }
+}
+
+
+3.Problem: Sum, Difference, Product, Division and Modulo.
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      int num1 = o.nextInt();
+      int num2 = o.nextInt();
+      System.out.println(num1+num2);
+      System.out.println(num1-num2);
+      System.out.println(num1*num2);
+      System.out.println(num1/num2);
+      System.out.println(num1%num2);
+  }
+}
+
+4.ASCII
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+    Scanner o = new Scanner(System.in);
+    int b = o.nextInt();
+    System.out.println((char)b);
+    
+  }
+}
+
+5.Update counter
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      int n = o.nextInt();
+      
+      System.out.println((((n + 5) * 2)-3));
+  }
+}
+
+6.Odd or Even
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      int numb = o.nextInt();
+      if(numb%2==0) {
+        System.out.println("Even");
+      } else {
+        System.out.println("Odd");
+      }
+     
+  }
+}
+
+
+7.Greatest Among Three Numbers
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      int s1 = o.nextInt();
+      int s2 = o.nextInt();
+      int s3 = o.nextInt();
+      if(s1>s2 && s1>s3) {
+        System.out.print(s1);
+      }else if(s2>s1 && s2>s3) {
+        System.out.print(s2);
+      }else{
+        System.out.print(s3);
+      }
+  }
+}
+
+
+8.Character Digit to Integer
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      char c = o.next().charAt(0);
+      System.out.println((int)c-48);
+  }
+}
+
+
+9.Personalized Greeting
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      String s = o.next();
+      System.out.println("Hi "+s+", welcome to the programming class!");
+  }
+}
+
+
+10.Calculate Total and Average Marks
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      String s = o.next();
+      int m1 = o.nextInt();
+      int m2 = o.nextInt();
+      int m3 = o.nextInt();
+      int m4 = o.nextInt();
+      int m5 = o.nextInt();
+      int total=m1+m2+m3+m4+m5;
+      double avg = total/5.0;
+      System.out.println("Student Name: "+s);
+      System.out.println("Total Marks: "+total);
+      System.out.printf("Average Marks: %.2f\n",avg);
+      
+      
+  }
+}
+
+
+11.Shape Area Calculation
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      int s = o.nextInt();
+      int l = o.nextInt();
+      int br = o.nextInt();
+      int r = o.nextInt();
+      int ba = o.nextInt();
+      int h = o.nextInt();
+      double pi = 3.14;
+      System.out.println("Area of Square="+(s*s));
+      System.out.println("Area of Rectangle="+(l*br));
+    
+      System.out.printf("Area of Circle=%.2f\n",pi*Math.pow(r,2));
+      System.out.println("Area of Triangle="+(int)((0.5)*ba*h));
+  }
+}
+
+
+12.Shape Perimeter Calculation Program
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+     Scanner o = new Scanner(System.in);
+     int a = o.nextInt();
+     int l = o.nextInt();
+     int w = o.nextInt();
+     int r = o.nextInt();
+     int b1 = o.nextInt();
+     int s  = o.nextInt();
+     int b2 = o.nextInt();
+     double e = 3.14;
+     System.out.println(4*a);
+     System.out.println(2*(l+w));
+     System.out.printf("%.2f\n",2.0*e*r);
+     System.out.println(s+b1+b2);
+  }
+}
+
+
+13.Handling Mixed Inputs in Java
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner o = new Scanner(System.in);
+      int m = o.nextInt();
+      o.nextLine();
+      String s = o.nextLine();
+      System.out.println(m);
+      System.out.println(s);
+  }
+}
+
+
+
+
+
+
+
